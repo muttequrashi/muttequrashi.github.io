@@ -163,7 +163,6 @@ sections:
     content:
       title: Contact
       email: muttequreshi@gmail.com
-      phone: +33 07 83 85 3998
       appointment_url: 'https://calendly.com/muttequreshi'
       address:
         city: Paris
