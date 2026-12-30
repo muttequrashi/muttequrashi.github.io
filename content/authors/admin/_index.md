@@ -6,10 +6,8 @@ last_name: Rehman
 status:
   icon: 🧑‍💻️
 superuser: true
-role: Independent AI Engineer · LLMs, RAG, Agents · Computer Vision on Edge
-organizations:
-  - name: Independent
-    url: ''
+role: AI and Robotics Engineer · Computer Vision on Edge · LLMs and Agents
+organizations: []
 bio: I build production AI systems. LLM agents, RAG pipelines, and computer vision on the edge.
 interests:
   - Large Language Models and Agents
@@ -126,8 +124,8 @@ social:
 highlight_name: true
 ---
 
-I am Mutte Ur Rehman, an Independent AI Engineer based in Paris. I build production AI systems end to end: LLM agents with tool calling, memory and multi-step planning; retrieval systems with citation-grounded generation; computer vision pipelines quantized for NVIDIA Jetson edge devices; and industrial IoT with custom PCBs and in-house firmware.
+I am Mutte Ur Rehman, an AI and robotics engineer based in Paris, and cofounder and CTO of [VNEXIA](https://vnexia.com). I build production AI systems end to end: LLM agents with tool calling, memory and multi-step planning; retrieval systems with citation-grounded generation; computer vision pipelines quantized for NVIDIA Jetson edge devices; and industrial IoT with custom PCBs and in-house firmware.
 
-I care more about the "will this survive production" question than the "does the notebook run" question. I own systems from data pipeline through deployment, and I am equally comfortable being the outside pair of eyes on someone else's architecture. Selected independent engagements: architecture reviews for on-prem LLM deployments, RAG builds, edge-AI deployments, and hardware audits.
+I care more about the "will this survive production" question than the "does the notebook run" question. I like owning a system from the data pipeline through to deployment, including the hardware it runs on.
 
 Peer-reviewed publication in computer vision and control (ICEET 2019). MSc VIBOT, Université de Bourgogne. BE Mechatronics, Air University Islamabad.

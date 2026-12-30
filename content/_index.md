@@ -24,21 +24,19 @@ sections:
       title: Experience
       date_format: Jan 2006
       items:
-        - title: Independent AI Engineer
-          company: Self-employed
-          location: Paris, France (Remote worldwide)
-          date_start: '2024-05-01'
+        - title: Cofounder and CTO
+          company: VNEXIA
+          company_url: 'https://vnexia.com'
+          location: Paris, France
+          date_start: '2024-07-01'
           date_end: ''
           description: |2-
-            • Independent engagements in production AI: LLM/RAG systems, agentic tool-use, computer vision on edge devices, embedded IoT with ML on top.
-            • Architecture reviews for teams deploying open-weight LLMs on-prem (Ollama, vLLM, llama.cpp; NVIDIA CUDA vs Apple Silicon vs AMD trade-offs).
-            • RAG pipelines with hybrid retrieval and citation-grounded generation.
-            • Multi-camera edge CV on Jetson Orin quantized to INT8, deployed to production customer sites.
-            • Industrial IoT: LoRaWAN sensor fleet design, custom ESP32-class PCBs, in-house firmware.
-            • Hardware review: KiCad schematic audits, USB-C/RP2040 boards, mesh RF networks.
+            • Building AI safety systems for construction sites, from the first prototype to systems running on site.
+            • Real time computer vision and LiDAR perception running on edge devices.
+            • Hardware, embedded software and deployment.
 
         - title: Embedded Systems Engineer
-          company: H2 Fuel-Cell VTOL Drone Startup (Confidential)
+          company: HyLight
           location: Île-de-France, France
           date_start: '2024-06-01'
           date_end: '2025-01-31'
@@ -46,6 +44,16 @@ sections:
             • Designed custom PCBs for a hydrogen-airship aerial inspection platform.
             • Wrote embedded C/C++ and Python for test-bench systems.
             • Developed PX4 drivers to integrate sensors with Pixhawk flight controllers.
+
+        - title: Research Engineer in Robotics
+          company: ISIR (Institut des Systèmes Intelligents et de Robotique)
+          location: Paris, France
+          date_start: '2024-05-01'
+          date_end: '2024-06-30'
+          description: |2-
+            • Worked with European teams on the PILLAR-Robots project.
+            • Simulation and real time control of the TIAGo robot with PAL Robotics, using Docker.
+            • Wrote the setup guide for the simulation and the real robot.
 
         - title: Computer Vision & ML Engineer
           company: Freelance
